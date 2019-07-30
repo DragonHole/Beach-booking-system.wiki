@@ -1,6 +1,6 @@
 Welcome to the Beach-booking-system wiki!
-# Happy bitch equipment booking system 
-Happy bitch equipment booking system is an application based on QT framework. It is designed to run on computers at the equipment booking centre, provide simple self services.
+# Beach equipment booking system 
+Happy beach equipment booking system is an application based on QT framework. It is designed to run on computers at the equipment booking centre, provide simple self services.
 
 latest compiled version can be found here(MacOS):   
 "link"
